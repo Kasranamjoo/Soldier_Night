@@ -1,0 +1,128 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!78 &1
+TagManager:
+  serializedVersion: 3
+  tags:
+  - GroundDetector
+  - Ground
+  - Crow
+  - Bridge
+  - GV_1
+  - GV_2
+  - GlobalLight
+  - Fog
+  layers:
+  - Default
+  - TransparentFX
+  - Ignore Raycast
+  - 
+  - Water
+  - UI
+  - 
+  - Background
+  - Ground
+  - Player
+  - Enemy
+  - Bridge
+  - Cave
+  - CaveLight
+  - Tree
+  - Crow
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  - 
+  m_SortingLayers:
+  - name: Default
+    uniqueID: 0
+    locked: 0
+  - name: Background
+    uniqueID: 1195200429
+    locked: 0
+  - name: Light Strike
+    uniqueID: 1382389461
+    locked: 0
+  - name: CaveWall
+    uniqueID: 74674727
+    locked: 0
+  - name: Fanos
+    uniqueID: 1871594583
+    locked: 0
+  - name: Tree4
+    uniqueID: 2284155797
+    locked: 0
+  - name: Design4
+    uniqueID: 3563281805
+    locked: 0
+  - name: Tree3
+    uniqueID: 3563947843
+    locked: 0
+  - name: Design3
+    uniqueID: 1637161409
+    locked: 0
+  - name: Tree2
+    uniqueID: 3861551825
+    locked: 0
+  - name: Design2
+    uniqueID: 1284375773
+    locked: 0
+  - name: Tent
+    uniqueID: 1415912563
+    locked: 0
+  - name: Fog
+    uniqueID: 572371441
+    locked: 0
+  - name: cave
+    uniqueID: 2178559519
+    locked: 0
+  - name: cave light
+    uniqueID: 3620327985
+    locked: 0
+  - name: Bridge
+    uniqueID: 1265314379
+    locked: 0
+  - name: Enemy
+    uniqueID: 3145520459
+    locked: 0
+  - name: Player
+    uniqueID: 1879869993
+    locked: 0
+  - name: Tree1
+    uniqueID: 3178630103
+    locked: 0
+  - name: Design1
+    uniqueID: 565672315
+    locked: 0
+  - name: Fire
+    uniqueID: 3214295295
+    locked: 0
+  - name: FireSmoke
+    uniqueID: 305950963
+    locked: 0
+  - name: Ground
+    uniqueID: 2807742369
+    locked: 0
+  - name: Dust
+    uniqueID: 3891829267
+    locked: 0
+  - name: Lamps
+    uniqueID: 2437937959
+    locked: 0
+  - name: rain
+    uniqueID: 4213818071
+    locked: 0
+  m_RenderingLayers:
+  - Default
